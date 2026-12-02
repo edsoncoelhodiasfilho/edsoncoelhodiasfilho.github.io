@@ -5,7 +5,7 @@
   --ink:#333333;
   --muted:#737373;
   --line:#e5e5e5;
-  --page:#ededed;
+  --page:#ffffff;
   --surface:#ffffff;
   --font:"DM Sans",Arial,sans-serif;
 }
@@ -46,4 +46,21 @@ a{color:inherit;text-decoration:none}
   .hero { grid-template-columns: minmax(0, 1fr) !important; gap: 0 !important; padding: 32px 5% 38px !important; }
   .hero-copy { width: 100%; max-width: 100%; }
   .hero-aside-image, .hero-aside-image img { display: none !important; }
+}
+
+
+/* Faixa do cabeçalho uniforme, sem blocos laterais ou margens coloridas. */
+html, body {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+}
+.site-header {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  box-sizing: border-box;
+  background: var(--ml-yellow);
 }
