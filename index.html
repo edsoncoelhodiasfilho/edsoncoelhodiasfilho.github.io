@@ -1,52 +1,63 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ERALIS — Ideias que ganham forma</title>
-<meta name="description" content="Peças 3D criativas, personalizadas e sob encomenda. ERALIS — ideias que ganham forma.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffe600">
+<meta name="description" content="Encontre os produtos ERALIS e acesse os anúncios disponíveis no Mercado Livre.">
+<title>ERALIS | Produtos no Mercado Livre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
 <body>
-<div class="announcement"><div class="wrap announcement-inner"><span>✨ Peças 3D que deixam o dia mais divertido</span><a id="wa-header" href="#" target="_blank" rel="noopener">Fale com a ERALIS →</a></div></div>
-<header class="site-header"><div class="wrap nav">
-  <a class="brand" href="#top" aria-label="ERALIS início"><img src="assets/eralis-logo.png" alt="ERALIS" class="brand-logo"><span><b>ERALIS</b><small>IDEIAS QUE GANHAM FORMA</small></span></a>
-  <nav class="nav-links"><a href="#catalogo">Produtos</a><a href="#como-funciona">Como funciona</a><a href="#contato">Personalize</a></nav>
-  <div class="nav-actions"><a class="nav-account" href="cliente.html" aria-label="Minha conta">👤 <span>Minha conta</span></a><a class="nav-cart" href="#" aria-label="Abrir carrinho">🛒</a></div>
-</div></header>
+<div class="marketplace-topline"><span>ERALIS · DESIGN E IMPRESSÃO 3D</span><span>Encontre nossos produtos no Mercado Livre</span></div>
+<header class="site-header">
+  <a class="brand" href="#topo" aria-label="ERALIS - início">
+    <img src="eralis-logo.png" class="brand-logo" alt="ERALIS">
+    <span class="brand-subtitle">LOJA DE PRODUTOS CRIATIVOS</span>
+  </a>
+  <div class="header-message"><span class="header-dot"></span> Produtos com anúncio no Mercado Livre</div>
+  <a class="header-link" href="#catalogo">Ver catálogo <span aria-hidden="true">↓</span></a>
+</header>
+<main id="topo">
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="eyebrow-mark">E.</span> VITRINE ERALIS</div>
+      <h1>Encontre seu próximo<br><span>detalhe favorito.</span></h1>
+      <p>Explore nossos produtos criativos e acesse cada anúncio para conferir as condições de compra diretamente no Mercado Livre.</p>
+      <a class="primary-link" href="#catalogo">Explorar produtos <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="hero-aside" aria-label="Informações da vitrine">
+      <div class="hero-icon">E.</div>
+      <strong>ERALIS</strong>
+      <span>Design · Criatividade · Impressão 3D</span>
+      <div class="hero-rule"></div>
+      <small>Escolha o produto e veja o anúncio no Mercado Livre.</small>
+    </div>
+  </section>
 
-<main id="top">
-<section class="hero"><div class="wrap hero-grid">
-  <div class="hero-copy">
-    <div class="pill"><span>●</span> impressão 3D + criatividade</div>
-    <h1>Ideias que<br><em>ganham forma.</em></h1>
-    <p>Peças 3D criativas para presentear, organizar, decorar e deixar seus projetos com a sua cara.</p>
-    <div class="hero-actions"><a class="btn btn-primary" href="#catalogo">Ver produtos <span>→</span></a><button class="btn btn-light" id="quoteBtn" type="button">Quero criar uma peça</button></div>
-  </div>
-  <div class="hero-art" aria-hidden="true">
-    <div class="blob blob-yellow"></div><div class="blob blob-blue"></div><div class="blob blob-pink"></div>
-    <div class="floating-shape shape-star">★</div><div class="floating-shape shape-circle"></div>
-    <div class="hero-cube"><div class="cube-face cube-top"></div><div class="cube-face cube-left"></div><div class="cube-face cube-right"></div><span>3D</span></div>
-    <div class="confetti c1">✦</div><div class="confetti c2">●</div><div class="confetti c3">✚</div>
-  </div>
-</div></section>
-
-<section class="quick-cats" aria-label="Categorias"><div class="wrap cat-pills" id="quick-categories"></div></section>
-
-<section id="catalogo" class="catalog-section wrap"><div class="section-heading"><div><span class="section-kicker">ESCOLHA UMA IDEIA</span><h2>Peças que dão vontade de levar</h2><p>Explore o catálogo e encontre aquela peça que combina com você.</p></div></div><div id="catalog-rows"></div></section>
-
-<section class="highlight"><div class="wrap highlight-grid"><div><span class="section-kicker">FEITO SOB ENCOMENDA</span><h2>Você imagina.<br><strong>A gente imprime.</strong></h2><p>Tem uma ideia diferente? Mande uma referência, uma foto ou simplesmente conte o que você imaginou.</p><button class="btn btn-primary" id="quoteBtn2" type="button">Fazer orçamento →</button></div><div class="idea-board"><span class="sticker s1">WOW!</span><span class="sticker s2">3D</span><span class="sticker s3">♥</span><div class="mini-object obj1"></div><div class="mini-object obj2"></div><div class="mini-object obj3"></div><div class="board-note">IDEIAS<br><b>GANHAM</b><br>FORMA</div></div></div></section>
-
-<section id="como-funciona" class="steps-section wrap"><div class="section-heading centered"><div><span class="section-kicker">SEM COMPLICAÇÃO</span><h2>Como funciona?</h2><p>Do primeiro clique até a sua peça em mãos.</p></div></div><div class="steps-grid"><article><span class="step-icon i1">🧊</span><span class="step-num">01</span><h3>Escolha uma peça</h3><p>Encontre no catálogo e adicione no carrinho.</p></article><article><span class="step-icon i2">🛒</span><span class="step-num">02</span><h3>Carrinho</h3><p>Finaliza a sua compra na melhor forma de pagamento</p></article><article><span class="step-icon i3">🖨️</span><span class="step-num">03</span><h3>A gente produz</h3><p>Sua peça é preparada com atenção aos detalhes.</p></article><article><span class="step-icon i4">🎉</span><span class="step-num">04</span><h3>Você recebe em casa</h3><p>Pronto! É só aproveitar o seu produto e avaliar depois. Estamos sempre atentos aos comentários.</p></article></div></section>
-
-
+  <section class="catalog-section" id="catalogo">
+    <div class="section-heading">
+      <div><span class="section-kicker">VITRINE DE PRODUTOS</span><h2>Produtos ERALIS</h2><p class="section-subtitle">Encontre, escolha e confira no Mercado Livre.</p></div>
+      <span class="product-count" id="product-count">Carregando produtos...</span>
+    </div>
+    <div class="catalog-tools">
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar produtos na ERALIS" autocomplete="off"></label>
+      <div class="category-list" id="categories" aria-label="Filtrar por categoria"></div>
+    </div>
+    <div class="product-grid" id="product-grid" aria-live="polite"></div>
+    <div class="empty-state" id="empty-state" hidden><span class="empty-icon">✳</span><h3>Estamos preparando a vitrine.</h3><p>Em breve, os produtos ERALIS estarão disponíveis aqui.</p><small>Adicione os anúncios ao arquivo <code>products.json</code> para exibi-los.</small></div>
+    <p class="load-error" id="load-error" hidden>Não foi possível carregar o catálogo. Verifique o arquivo products.json.</p>
+    <div class="catalog-note"><span class="note-symbol">i</span><span>Os preços e as condições de compra devem ser confirmados na página de cada anúncio no Mercado Livre.</span></div>
+  </section>
 </main>
-<footer><div class="wrap footer-inner"><div class="footer-brand"><img src="assets/eralis-logo.png" alt="ERALIS" class="brand-logo"><div><b>ERALIS</b><small>IDEIAS QUE GANHAM FORMA</small></div></div><p>Eralis — peças impressas em 3D, sob encomenda</p><span>Aracaju/SE</span></div></footer>
-
-<div class="modal-overlay" id="modal-overlay" hidden><div class="modal-box"><button class="modal-close" id="modal-close" aria-label="Fechar">×</button><div class="modal-body"><div class="modal-gallery"><div class="modal-main"><button class="modal-nav modal-prev" id="modal-prev" aria-label="Foto anterior">‹</button><img class="modal-image" id="modal-image" src="" alt=""><video class="modal-video" id="modal-video" playsinline preload="metadata" hidden></video><button class="modal-nav modal-next" id="modal-next" aria-label="Próxima foto">›</button></div><div class="modal-thumbs" id="modal-thumbs"></div></div><div class="modal-info"><h4 class="modal-title" id="modal-title"></h4><p class="modal-desc" id="modal-desc"></p><div class="modal-bottom-row"><div class="modal-measurements" id="modal-size"></div><div class="modal-purchase"><div class="modal-price" id="modal-price"></div></div></div></div></div></div></div>
-<div class="image-zoom-overlay" id="image-zoom-overlay" hidden><button class="image-zoom-close" id="image-zoom-close" type="button">×</button><img id="image-zoom" src="" alt=""></div>
-
-<dialog id="quoteModal" class="quote-modal"><button class="quote-modal-close" id="quoteClose" type="button">×</button><div class="quote-header"><p class="quote-eyebrow">✨ SOLICITE UM ORÇAMENTO</p><h2>Conte-nos sobre seu projeto</h2><p>Uma foto, uma referência ou só uma ideia já é suficiente para começar.</p></div><form id="quoteForm" action="https://formsubmit.co/eralis3d@gmail.com" method="POST" enctype="multipart/form-data"><input type="hidden" name="_subject" value="Novo pedido de orçamento — ERALIS"><input type="hidden" name="_captcha" value="true"><input type="hidden" name="_template" value="table"><input type="hidden" name="_url" id="quoteFormUrl"><input type="hidden" name="_next" id="quoteFormNext"><div class="quote-form-group"><label for="quoteDescription">Fale sobre o que precisa:</label><textarea id="quoteDescription" name="fi-text-description" rows="5" placeholder="Descreva sua ideia, produto, personalização ou projeto..." required></textarea></div><fieldset class="quote-fieldset"><legend>Dimensões <span>(centímetros)</span></legend><div class="dimensions-grid"><div class="quote-form-group"><label for="quoteHeight">Altura</label><input id="quoteHeight" name="fi-number-height" type="number" min="0" step="0.1"></div><div class="quote-form-group"><label for="quoteWidth">Largura</label><input id="quoteWidth" name="fi-number-width" type="number" min="0" step="0.1"></div><div class="quote-form-group"><label for="quoteLength">Comprimento</label><input id="quoteLength" name="fi-number-length" type="number" min="0" step="0.1"></div><div class="quote-form-group"><label for="quoteDepth">Profundidade</label><input id="quoteDepth" name="fi-number-depth" type="number" min="0" step="0.1"></div></div></fieldset><div class="quote-form-group"><label for="quoteReference">Imagem de referência (opcional)</label><div class="upload-box" id="uploadBox"><input id="quoteReference" name="fi-file-reference" type="file" accept="image/jpeg,image/png,image/webp,image/gif"><div class="upload-content"><span class="upload-icon">↑</span><strong>Selecione uma imagem</strong><small>JPG, PNG, WEBP ou GIF</small><span class="file-name" id="fileName">Nenhum arquivo selecionado</span></div></div></div><div class="quote-actions"><button class="btn btn-light" id="quoteCancel" type="button">Cancelar</button><button class="btn btn-primary" type="submit">Enviar solicitação →</button></div><p class="quote-note">As dimensões são aproximadas. Se não souber alguma medida, deixe em branco.</p></form></dialog>
-<script src="supabase-config.js"></script><script src="app.js"></script><script src="public-supabase.js"></script>
-<script>document.addEventListener('DOMContentLoaded',()=>{['quoteBtn2'].forEach(id=>document.getElementById(id)?.addEventListener('click',()=>document.getElementById('quoteModal')?.showModal()));});</script>
-</body></html>
+<footer class="site-footer">
+  <a class="footer-brand" href="#topo" aria-label="ERALIS - voltar ao início"><img src="eralis-logo.png" alt="ERALIS" class="footer-logo"></a>
+  <span>© <span id="year"></span> ERALIS. Todos os direitos reservados.</span>
+  <span>Vitrine independente de produtos anunciados no Mercado Livre.</span>
+</footer>
+</body>
+</html>
