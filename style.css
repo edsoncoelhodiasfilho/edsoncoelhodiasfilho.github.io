@@ -47,3 +47,105 @@ a{color:inherit;text-decoration:none}
   .hero-copy { width: 100%; max-width: 100%; }
   .hero-aside-image, .hero-aside-image img { display: none !important; }
 }
+
+
+/* Correção de largura total do banner e responsividade, sem alterar o tema. */
+html, body {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: hidden;
+}
+body {
+  background: #ffffff;
+}
+.hero {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  box-sizing: border-box;
+  padding-left: max(5%, calc((100% - 1180px) / 2));
+  padding-right: max(5%, calc((100% - 1180px) / 2));
+}
+.site-header {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+}
+@media (max-width: 767px) {
+  .site-header {
+    min-height: 78px;
+    padding: 10px 4%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .brand-logo {
+    width: clamp(104px, 34vw, 120px);
+    max-height: 34px;
+  }
+  .header-message {
+    position: static;
+    transform: none;
+    max-width: 52%;
+    white-space: normal;
+    text-align: right;
+    justify-content: flex-end;
+    font-size: clamp(8px, 2.4vw, 10px);
+    line-height: 1.25;
+    gap: 6px;
+  }
+  .header-dot {
+    flex: 0 0 7px;
+  }
+  .hero {
+    display: grid;
+    width: 100%;
+    max-width: none;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 0 !important;
+    padding: 30px 5% 34px !important;
+  }
+  .hero-copy {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .hero h1 {
+    font-size: clamp(30px, 8vw, 38px);
+    overflow-wrap: break-word;
+  }
+  .hero-copy p {
+    max-width: 100%;
+    font-size: 12px;
+    line-height: 1.65;
+  }
+  .hero-aside-image,
+  .hero-aside-image img {
+    display: none !important;
+  }
+  .catalog-section {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 380px) {
+  .site-header {
+    align-items: center;
+  }
+  .header-message {
+    max-width: 48%;
+    font-size: 8px;
+  }
+  .hero h1 {
+    font-size: 30px;
+  }
+  .product-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
