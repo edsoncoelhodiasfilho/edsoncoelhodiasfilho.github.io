@@ -15,7 +15,9 @@
     "name": "Decoração Gatos Dormindo ERALIS",
     "category": "Decoração",
     "description": "Peça decorativa com gatos dormindo. Consulte o anúncio para ver fotos, detalhes e condições atualizadas.",
-    "images": [],
+    "images": [
+      "assets/gato-sono-eralis.webp"
+    ],
     "mlUrl": "https://www.mercadolivre.com.br/decoracao-gatos-dormindo-eralis/up/MLBU5900300416?pdp_filters=item_id:MLB7986084878",
     "active": true
   },
@@ -24,7 +26,9 @@
     "name": "Miniatura Decorativa Príncipe entre a Lua e as Estrelas",
     "category": "Decoração",
     "description": "Miniatura decorativa temática de príncipe, lua e estrelas. Consulte o anúncio para ver fotos, detalhes e condições atualizadas.",
-    "images": [],
+    "images": [
+      "assets/principe-lua-estrelas.webp"
+    ],
     "mlUrl": "https://www.mercadolivre.com.br/miniatura-decorativa-principe-entre-a-lua-e-as-estrelas/up/MLBU5847230889?pdp_filters=item_id:MLB7986693638",
     "active": true
   },
@@ -33,7 +37,9 @@
     "name": "Kit 5 Casinhas Natalinas Decorativas Brancas com Luz LED",
     "category": "Natal",
     "description": "Conjunto com cinco casinhas natalinas decorativas brancas e iluminação LED. Consulte o anúncio para ver fotos, detalhes e condições atualizadas.",
-    "images": [],
+    "images": [
+      "assets/kit-casinhas-natalinas-led.webp"
+    ],
     "mlUrl": "https://www.mercadolivre.com.br/kit-5-casinhas-natalinas-decorativas-brancas-com-luz-led/up/MLBU6066417964?pdp_filters=item_id:MLB8059798380",
     "active": true
   },
