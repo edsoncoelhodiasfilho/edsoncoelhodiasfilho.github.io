@@ -4,8 +4,46 @@
     "name": "Presépio Decorativo Árvore da Esperança",
     "category": "Natal",
     "description": "Composição natalina com árvore decorativa de 15 cm e presépio sobre base de aproximadamente 16 × 11 cm. Consulte o anúncio para detalhes e condições atualizadas.",
-    "images": ["assets/presepio-arvore-da-esperanca.webp"],
+    "images": [
+      "assets/presepio-arvore-da-esperanca.webp"
+    ],
     "mlUrl": "https://www.mercadolivre.com.br/presepio-decorativo-arvore-da-esperanca/p/MLB2130210234?pdp_filters=item_id:MLB5559722855",
+    "active": true
+  },
+  {
+    "id": "decoracao-gatos-dormindo",
+    "name": "Decoração Gatos Dormindo ERALIS",
+    "category": "Decoração",
+    "description": "Peça decorativa com gatos dormindo. Consulte o anúncio para ver fotos, detalhes e condições atualizadas.",
+    "images": [],
+    "mlUrl": "https://www.mercadolivre.com.br/decoracao-gatos-dormindo-eralis/up/MLBU5900300416?pdp_filters=item_id:MLB7986084878",
+    "active": true
+  },
+  {
+    "id": "miniatura-principe-lua-estrelas",
+    "name": "Miniatura Decorativa Príncipe entre a Lua e as Estrelas",
+    "category": "Decoração",
+    "description": "Miniatura decorativa temática de príncipe, lua e estrelas. Consulte o anúncio para ver fotos, detalhes e condições atualizadas.",
+    "images": [],
+    "mlUrl": "https://www.mercadolivre.com.br/miniatura-decorativa-principe-entre-a-lua-e-as-estrelas/up/MLBU5847230889?pdp_filters=item_id:MLB7986693638",
+    "active": true
+  },
+  {
+    "id": "kit-5-casinhas-natalinas-led",
+    "name": "Kit 5 Casinhas Natalinas Decorativas Brancas com Luz LED",
+    "category": "Natal",
+    "description": "Conjunto com cinco casinhas natalinas decorativas brancas e iluminação LED. Consulte o anúncio para ver fotos, detalhes e condições atualizadas.",
+    "images": [],
+    "mlUrl": "https://www.mercadolivre.com.br/kit-5-casinhas-natalinas-decorativas-brancas-com-luz-led/up/MLBU6066417964?pdp_filters=item_id:MLB8059798380",
+    "active": true
+  },
+  {
+    "id": "meu-cantinho-de-natal",
+    "name": "Meu Cantinho de Natal ERALIS",
+    "category": "Natal",
+    "description": "Decoração natalina Meu Cantinho de Natal. Consulte o anúncio para ver fotos, detalhes e condições atualizadas.",
+    "images": [],
+    "mlUrl": "https://www.mercadolivre.com.br/meu-cantinho-de-natal-eralis-decoracao-natalina/p/MLB2122871263?pdp_filters=item_id:MLB8012023072",
     "active": true
   }
 ]

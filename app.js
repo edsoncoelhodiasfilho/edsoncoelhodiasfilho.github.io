@@ -1,6 +1,6 @@
 // Catálogo ERALIS: produtos cadastrados manualmente em products.json.
-const grid=document.querySelector("#product-grid"),searchInput=document.querySelector("#search"),emptyEl=document.querySelector("#empty-state"),errorEl=document.querySelector("#load-error");
-let products=[];
+const grid=document.querySelector("#product-grid"),categoriesEl=document.querySelector("#categories"),searchInput=document.querySelector("#search"),countEl=document.querySelector("#product-count"),emptyEl=document.querySelector("#empty-state"),errorEl=document.querySelector("#load-error");
+let products=[],selectedCategory="Todos";
 const money=v=>typeof v==="number"&&Number.isFinite(v)?v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}):"";
 function safeHttpUrl(v){try{const u=new URL(v);return u.protocol==="https:"?u.href:""}catch{return""}}
 function safeImageUrl(v){
@@ -9,6 +9,7 @@ function safeImageUrl(v){
   if(typeof v!=="string" || !v.trim() || v.startsWith("/") || v.startsWith("\\") || v.includes("..") || /^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(v) || v.startsWith("//")) return "";
   return v;
 }
+function makeCategoryFilters(){const names=[...new Set(products.filter(p=>p.active!==false&&p.category).map(p=>p.category))].sort((a,b)=>a.localeCompare(b,"pt-BR"));categoriesEl.replaceChildren();["Todos",...names].forEach(name=>{const b=document.createElement("button");b.className=`category-button${selectedCategory===name?" active":""}`;b.type="button";b.textContent=name;b.setAttribute("aria-pressed",String(selectedCategory===name));b.addEventListener("click",()=>{selectedCategory=name;makeCategoryFilters();renderProducts()});categoriesEl.append(b)})}
 function createProductCard(p){
   const card=document.createElement("article");card.className="product-card";
   const wrap=document.createElement("div");wrap.className="product-image-wrap";
@@ -27,7 +28,7 @@ function createProductCard(p){
   if(url){const buy=document.createElement("a");buy.className="buy-link";buy.href=url;buy.target="_blank";buy.rel="noopener noreferrer";buy.textContent="Ver no Mercado Livre ↗";buy.setAttribute("aria-label",`Ver ${p.name||"produto"} no Mercado Livre`);bottom.append(buy)}
   info.append(cat,name,desc,bottom);card.append(wrap,info);return card
 }
-function renderProducts(){const term=searchInput.value.trim().toLocaleLowerCase("pt-BR");const visible=products.filter(p=>p.active!==false&&`${p.name||""} ${p.description||""} ${p.category||""}`.toLocaleLowerCase("pt-BR").includes(term));grid.replaceChildren(...visible.map(createProductCard));emptyEl.hidden=products.length>0;if(products.length>0&&visible.length===0){const msg=document.createElement("p");msg.className="empty-state";msg.textContent="Nenhum produto encontrado com esses filtros.";grid.append(msg)}}
+function renderProducts(){const term=searchInput.value.trim().toLocaleLowerCase("pt-BR");const visible=products.filter(p=>p.active!==false&&(selectedCategory==="Todos"||p.category===selectedCategory)&&`${p.name||""} ${p.description||""} ${p.category||""}`.toLocaleLowerCase("pt-BR").includes(term));grid.replaceChildren(...visible.map(createProductCard));countEl.textContent=`${visible.length} ${visible.length===1?"produto":"produtos"}`;emptyEl.hidden=products.length>0;if(products.length>0&&visible.length===0){const msg=document.createElement("p");msg.className="empty-state";msg.textContent="Nenhum produto encontrado com esses filtros.";grid.append(msg)}}
 async function loadCatalog(){
   searchInput.addEventListener("input",renderProducts);
   try{
@@ -38,9 +39,10 @@ async function loadCatalog(){
     const d=await r.json();
     if(!Array.isArray(d)) throw Error("products.json precisa conter uma lista JSON (começando com [ e terminando com ]).");
     products=d.filter(p=>p&&typeof p==="object"&&p.active!==false);
-    renderProducts();
+    makeCategoryFilters();renderProducts();
   }catch(e){
     console.error("Falha ao carregar o catálogo ERALIS:",e);
+    countEl.textContent="Catálogo indisponível";
     errorEl.textContent=e.message||"Não foi possível carregar products.json. Confira se o arquivo está na mesma pasta de index.html.";
     errorEl.hidden=false;emptyEl.hidden=true;
   }
