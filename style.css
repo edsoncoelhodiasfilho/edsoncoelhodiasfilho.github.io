@@ -161,7 +161,7 @@ body {
   color: #292929;
   font-size: clamp(20px, 2.5vw, 28px);
   line-height: 1.25;
-  font-weight: 800;
+  font-weight: 400;
   letter-spacing: -0.035em;
 }
 @media (max-width: 640px) {
