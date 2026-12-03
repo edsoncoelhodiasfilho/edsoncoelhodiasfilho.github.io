@@ -1,4 +1,4 @@
-// Catálogo ERALIS: produtos cadastrados manualmente em products.json?v=4.
+// Catálogo ERALIS: produtos cadastrados manualmente em products.json?v=5.
 const grid=document.querySelector("#product-grid"),categoriesEl=document.querySelector("#categories"),searchInput=document.querySelector("#search"),countEl=document.querySelector("#product-count"),emptyEl=document.querySelector("#empty-state"),errorEl=document.querySelector("#load-error");
 let products=[],selectedCategory="Todos";
 const money=v=>typeof v==="number"&&Number.isFinite(v)?v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}):"";
@@ -22,28 +22,30 @@ function createProductCard(p){
   const cat=document.createElement("span");cat.className="product-category";cat.textContent=p.category||"ERALIS";
   const name=document.createElement("h3");name.className="product-name";name.textContent=p.name||"Produto ERALIS";
   const desc=document.createElement("p");desc.className="product-description";desc.textContent=p.description||"";
+  if(p.paymentNote){const payment=document.createElement("small");payment.className="payment-note";payment.textContent=p.paymentNote;info.append(cat,name,desc,payment)}
   const bottom=document.createElement("div");bottom.className="product-bottom";
   const price=money(p.price);
   if(price){const priceEl=document.createElement("span");priceEl.className="product-price";priceEl.textContent=price;bottom.append(priceEl);const caption=document.createElement("small");caption.className="price-caption";caption.textContent="Confira o valor atualizado no anúncio";bottom.append(caption)}
   if(url){const buy=document.createElement("a");buy.className="buy-link";buy.href=url;buy.target="_blank";buy.rel="noopener noreferrer";buy.textContent="Ver no Mercado Livre ↗";buy.setAttribute("aria-label",`Ver ${p.name||"produto"} no Mercado Livre`);bottom.append(buy)}
-  info.append(cat,name,desc,bottom);card.append(wrap,info);return card
+  if(!p.paymentNote) info.append(cat,name,desc);
+  info.append(bottom);card.append(wrap,info);return card
 }
 function renderProducts(){const term=searchInput.value.trim().toLocaleLowerCase("pt-BR");const visible=products.filter(p=>p.active!==false&&(selectedCategory==="Todos"||p.category===selectedCategory)&&`${p.name||""} ${p.description||""} ${p.category||""}`.toLocaleLowerCase("pt-BR").includes(term));grid.replaceChildren(...visible.map(createProductCard));countEl.textContent=`${visible.length} ${visible.length===1?"produto":"produtos"}`;emptyEl.hidden=products.length>0;if(products.length>0&&visible.length===0){const msg=document.createElement("p");msg.className="empty-state";msg.textContent="Nenhum produto encontrado com esses filtros.";grid.append(msg)}}
 async function loadCatalog(){
   searchInput.addEventListener("input",renderProducts);
   try{
     if(location.protocol==="file:") throw Error("Abra o catálogo por uma hospedagem (GitHub Pages/Netlify) ou servidor local; não use duplo clique no index.html.");
-    const dataUrl=new URL("./products.json?v=4",document.baseURI);
+    const dataUrl=new URL("./products.json?v=5",document.baseURI);
     const r=await fetch(dataUrl.href,{cache:"no-store"});
-    if(!r.ok) throw Error(`Não foi possível acessar ${dataUrl.pathname} (HTTP ${r.status}). Publique products.json?v=4 na mesma pasta de index.html.`);
+    if(!r.ok) throw Error(`Não foi possível acessar ${dataUrl.pathname} (HTTP ${r.status}). Publique products.json?v=5 na mesma pasta de index.html.`);
     const d=await r.json();
-    if(!Array.isArray(d)) throw Error("products.json?v=4 precisa conter uma lista JSON (começando com [ e terminando com ]).");
+    if(!Array.isArray(d)) throw Error("products.json?v=5 precisa conter uma lista JSON (começando com [ e terminando com ]).");
     products=d.filter(p=>p&&typeof p==="object"&&p.active!==false);
     makeCategoryFilters();renderProducts();
   }catch(e){
     console.error("Falha ao carregar o catálogo ERALIS:",e);
     countEl.textContent="Catálogo indisponível";
-    errorEl.textContent=e.message||"Não foi possível carregar products.json?v=4. Confira se o arquivo está na mesma pasta de index.html.";
+    errorEl.textContent=e.message||"Não foi possível carregar products.json?v=5. Confira se o arquivo está na mesma pasta de index.html.";
     errorEl.hidden=false;emptyEl.hidden=true;
   }
 }
