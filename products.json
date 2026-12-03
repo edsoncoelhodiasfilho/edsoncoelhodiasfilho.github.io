@@ -86,5 +86,38 @@
     ],
     "mlUrl": "https://www.mercadolivre.com.br/decoracao-pai-e-filha--primeiras-conquistas/up/MLBU5900443464?pdp_filters=item_id:MLB5551594621",
     "active": true
+  },
+  {
+    "id": "primeiras-conquistas-pai-filho",
+    "name": "Decoração Pai e Filho – Primeiras Conquistas",
+    "category": "Presentes",
+    "description": "Peça decorativa que celebra os momentos especiais entre pai e filho. Consulte o anúncio para detalhes e condições atualizadas.",
+    "images": [
+      "assets/primeiras-conquistas-pai-e-filho.webp"
+    ],
+    "mlUrl": "https://www.mercadolivre.com.br/decoracao-pai-e-filho--primeiras-conquistas/up/MLBU5920002482?pdp_filters=item_id:MLB5559503971",
+    "active": true
+  },
+  {
+    "id": "divino-espirito-santo-raio-de-luz",
+    "name": "Decoração Divino Espírito Santo – Raio de Luz",
+    "category": "Decoração",
+    "description": "Peça decorativa do Divino Espírito Santo com composição em formato de raio de luz. Consulte o anúncio para detalhes e condições atualizadas.",
+    "images": [
+      "assets/divino-espirito-santo-raio-de-luz.webp"
+    ],
+    "mlUrl": "https://www.mercadolivre.com.br/decoracao-divino-espirito-santo-raio-de-luz/up/MLBU5867108965?pdp_filters=item_id:MLB7995733356",
+    "active": true
+  },
+  {
+    "id": "astronautas-decorativos",
+    "name": "Astronautas Decorativos",
+    "category": "Hobbies e Geek",
+    "description": "Conjunto de astronautas decorativos para compor ambientes e espaços temáticos. Consulte o anúncio para detalhes e condições atualizadas.",
+    "images": [
+      "assets/astronautas-decorativos.webp"
+    ],
+    "mlUrl": "https://www.mercadolivre.com.br/astronautas-decorativos/up/MLBU5900250748",
+    "active": true
   }
 ]
