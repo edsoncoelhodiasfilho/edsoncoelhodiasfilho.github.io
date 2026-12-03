@@ -53,5 +53,38 @@
     ],
     "mlUrl": "https://www.mercadolivre.com.br/meu-cantinho-de-natal-eralis-decoracao-natalina/p/MLB2122871263?pdp_filters=item_id:MLB8012023072",
     "active": true
+  },
+  {
+    "id": "vila-do-papai-noel",
+    "name": "Vila do Papai Noel – Decoração Natalina",
+    "category": "Natal",
+    "description": "Cenário natalino com Papai Noel, árvore decorativa e casinha iluminada. Consulte o anúncio para detalhes e condições atualizadas.",
+    "images": [
+      "assets/vila-do-papai-noel.webp"
+    ],
+    "mlUrl": "https://www.mercadolivre.com.br/vila-do-papai-noel--decoracao-natalina/up/MLBU6036374912",
+    "active": true
+  },
+  {
+    "id": "mini-jesus-one",
+    "name": "Mini Jesus sobre o Letreiro Ore e Confie",
+    "category": "Decoração",
+    "description": "Miniatura decorativa de Jesus sobre letreiro Ore e Confie, com aproximadamente 15 cm no conjunto. Consulte o anúncio para detalhes e condições atualizadas.",
+    "images": [
+      "assets/mini-jesus-ore-e-confie.webp"
+    ],
+    "mlUrl": "https://www.mercadolivre.com.br/mini-jesus-7cm-com-texto-ore-e-confie-total-15-cm/up/MLBU5910918440",
+    "active": true
+  },
+  {
+    "id": "primeiras-conquistas-pai-filha",
+    "name": "Decoração Pai e Filha – Primeiras Conquistas",
+    "category": "Presentes",
+    "description": "Peça decorativa que representa um momento especial entre pai e filha. Consulte o anúncio para detalhes e condições atualizadas.",
+    "images": [
+      "assets/primeiras-conquistas-pai-e-filha.webp"
+    ],
+    "mlUrl": "https://www.mercadolivre.com.br/decoracao-pai-e-filha--primeiras-conquistas/up/MLBU5900443464?pdp_filters=item_id:MLB5551594621",
+    "active": true
   }
 ]
