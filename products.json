@@ -174,5 +174,38 @@
     ],
     "mlUrl": "https://www.mercadolivre.com.br/vasinhos-decorativos-boas-vibracoes-para-plantas/up/MLBU5858193135?pdp_filters=item_id:MLB7991708772",
     "active": true
+  },
+  {
+    "id": "escultura-corpo-mente-energia",
+    "name": "Escultura Decorativa Corpo, Mente e Energia",
+    "category": "Decoração",
+    "description": "Escultura decorativa que representa o equilíbrio entre corpo, mente e energia. Consulte o anúncio para detalhes e condições atualizadas.",
+    "images": [
+      "assets/escultura-corpo-mente-energia.webp"
+    ],
+    "mlUrl": "https://www.mercadolivre.com.br/escultura-decorativa-corpo-mente-e-energia/up/MLBU5911464360?pdp_filters=item_id:MLB5555891931",
+    "active": true
+  },
+  {
+    "id": "dino-colecao-encanto-croche",
+    "name": "Dino – Coleção Encanto Crochê",
+    "category": "Decoração",
+    "description": "Dino decorativo da Coleção Encanto Crochê, com visual inspirado no trabalho artesanal em crochê. Consulte o anúncio para detalhes e condições atualizadas.",
+    "images": [
+      "assets/dino-colecao-encanto-croche.webp"
+    ],
+    "mlUrl": "https://www.mercadolivre.com.br/dino-colecao-encanto-croche/up/MLBU5867225663?pdp_filters=item_id:MLB5560505675",
+    "active": true
+  },
+  {
+    "id": "corujinha-encanto-croche",
+    "name": "Corujinha – Coleção Encanto Crochê",
+    "category": "Decoração",
+    "description": "Corujinha decorativa da Coleção Encanto Crochê, com textura que remete ao crochê e detalhes delicados. Consulte o anúncio para detalhes e condições atualizadas.",
+    "images": [
+      "assets/corujinha-encanto-croche.webp"
+    ],
+    "mlUrl": "https://www.mercadolivre.com.br/corujinha-encanto-croche--decoracao/up/MLBU5857511605?pdp_filters=item_id:MLB7991205044",
+    "active": true
   }
 ]
