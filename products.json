@@ -119,5 +119,60 @@
     ],
     "mlUrl": "https://www.mercadolivre.com.br/astronautas-decorativos/up/MLBU5900250748",
     "active": true
+  },
+  {
+    "id": "nossa-senhora-iluminada-santinha-da-luz",
+    "name": "Nossa Senhora Iluminada – Santinha da Luz",
+    "category": "Religiosos",
+    "description": "Peça decorativa de Nossa Senhora com vela LED e base. Uma composição delicada para momentos de fé e serenidade. Consulte o anúncio para detalhes e condições atualizadas.",
+    "images": [
+      "assets/santinha-da-luz.webp"
+    ],
+    "mlUrl": "https://www.mercadolivre.com.br/nossa-senhora-iluminada-com-luz-decorativa-e-base/up/MLBU5858407141",
+    "active": true
+  },
+  {
+    "id": "guaxinim-colecao-encanto-croche",
+    "name": "Guaxinim – Coleção Encanto Crochê",
+    "category": "Decoração",
+    "description": "Miniatura decorativa de guaxinim com visual inspirado em peças de crochê. Consulte o anúncio para fotos, detalhes e condições atualizadas.",
+    "images": [
+      "assets/guaxinim-colecao-encanto-croche.webp"
+    ],
+    "mlUrl": "https://www.mercadolivre.com.br/guaxinim-colecao-encanto-croche/up/MLBU5921982236?pdp_filters=item_id:MLB7995723440",
+    "active": true
+  },
+  {
+    "id": "gatinho-fofo-colecao-encanto-croche",
+    "name": "Gatinho Fofo – Coleção Encanto Crochê",
+    "category": "Decoração",
+    "description": "Miniatura decorativa de gatinho com acabamento texturizado inspirado em crochê. Consulte o anúncio para fotos, detalhes e condições atualizadas.",
+    "images": [
+      "assets/gatinho-fofo-colecao-encanto-croche.webp"
+    ],
+    "mlUrl": "https://www.mercadolivre.com.br/gatinho-fofo-colecao-encanto-croche/p/MLB2121518393?pdp_filters=item_id:MLB5551585611",
+    "active": true
+  },
+  {
+    "id": "decoracao-gatos-harmonia-felina",
+    "name": "Decoração Gatos – Harmonia Felina",
+    "category": "Decoração",
+    "description": "Peça decorativa de gato com design escultural e linhas suaves. Consulte o anúncio para fotos, detalhes e condições atualizadas.",
+    "images": [
+      "assets/gatos-harmonia-felina.webp"
+    ],
+    "mlUrl": "https://www.mercadolivre.com.br/decoracao-gatos-harmonia-felina/up/MLBU5847002225?pdp_filters=item_id:MLB7986608230",
+    "active": true
+  },
+  {
+    "id": "vasinhos-decorativos-boas-vibracoes",
+    "name": "Vasinhos Decorativos – Boas Vibrações",
+    "category": "Decoração",
+    "description": "Conjunto de vasinhos decorativos com personagens e mensagens de paz, conhecimento e amor. Consulte o anúncio para detalhes e condições atualizadas.",
+    "images": [
+      "assets/vasinhos-boas-vibracoes.webp"
+    ],
+    "mlUrl": "https://www.mercadolivre.com.br/vasinhos-decorativos-boas-vibracoes-para-plantas/up/MLBU5858193135?pdp_filters=item_id:MLB7991708772",
+    "active": true
   }
 ]

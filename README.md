@@ -8,7 +8,7 @@ Mantenha estes arquivos juntos na mesma pasta:
 - `style.css`
 - `products.json`
 - `eralis-logo.png`
-- `assets/presepio-arvore-da-esperanca.webp`
+- `assets/ (imagens dos produtos)`
 
 ## Publicar no GitHub Pages
 
@@ -41,7 +41,7 @@ Edite `products.json`, mantendo uma lista JSON. Exemplo:
     "name": "Presépio Decorativo Árvore da Esperança",
     "category": "Natal",
     "description": "Composição natalina com árvore decorativa e presépio.",
-    "images": ["assets/presepio-arvore-da-esperanca.webp"],
+    "images": ["assets/ (imagens dos produtos)"],
     "mlUrl": "https://www.mercadolivre.com.br/presepio-decorativo-arvore-da-esperanca/p/MLB2130210234?pdp_filters=item_id:MLB5559722855",
     "active": true
   }
