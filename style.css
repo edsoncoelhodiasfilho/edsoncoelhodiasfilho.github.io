@@ -270,3 +270,21 @@ body {
     gap: 3px !important;
   }
 }
+
+
+/* Nova apresentação da chamada da vitrine: título e descrição discretos. */
+.catalog-intro .catalog-lead {
+  margin: 0;
+  font: inherit;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  font-weight: 600;
+  line-height: 1.25;
+  color: #252525;
+}
+.catalog-intro .catalog-description {
+  margin: 6px 0 0;
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #777;
+}
