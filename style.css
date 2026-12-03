@@ -149,3 +149,24 @@ body {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+
+/* Chamada principal da vitrine: destaque para a orientação ao visitante. */
+.catalog-intro {
+  width: 100%;
+  margin: 0;
+}
+.catalog-lead {
+  margin: 0;
+  color: #292929;
+  font-size: clamp(20px, 2.5vw, 28px);
+  line-height: 1.25;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+@media (max-width: 640px) {
+  .catalog-lead {
+    font-size: clamp(18px, 5vw, 23px);
+    line-height: 1.3;
+  }
+}
