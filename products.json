@@ -207,5 +207,15 @@
     ],
     "mlUrl": "https://www.mercadolivre.com.br/corujinha-encanto-croche--decoracao/up/MLBU5857511605?pdp_filters=item_id:MLB7991205044",
     "active": true
+  },
+  {
+    "id": "bandeja-porta-terco-eralis",
+    "name": "Bandeja Porta-Terço ERALIS",
+    "category": "Decoração",
+    "description": "Bandeja decorativa para terço",
+    "url": "https://www.mercadolivre.com.br/bandeja-porta-terco-eralis-decoracao/up/MLBU6165701090?pdp_filters=item_id:MLB8094065376",
+    "images": [
+      "assets/santa-porta-terco-bandeja-elevada.webp"
+    ]
   }
 ]
