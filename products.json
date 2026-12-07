@@ -220,5 +220,16 @@
     "mlUrl": "https://www.mercadolivre.com.br/bandeja-porta-terco-eralis-decoracao/up/MLBU6165701090?pdp_filters=item_id:MLB8094065376",
     "active": true,
     "paymentNote": "Consulte as opções de parcelamento pelo Mercado Pago no anúncio."
+  },
+  {
+    "id": "presepio-natividade-aurea-eralis",
+    "name": "Presépio Natividade Áurea ERALIS – Arco 30 cm Premium",
+    "category": "Natal",
+    "description": "Presépio decorativo Natividade Áurea com arco de 30 cm e figuras de Maria, José, Anjo e Menino Jesus. Edição Premium com acabamento multicolorido. Consulte o anúncio para medidas, detalhes e condições atualizadas.",
+    "images": [
+      "assets/natividade-aurea-eralis.webp"
+    ],
+    "mlUrl": "https://produto.mercadolivre.com.br/MLB-5667423063-presepio-natividade-aurea-eralis-com-arco-30cm-premium-_JM",
+    "active": true
   }
 ]
